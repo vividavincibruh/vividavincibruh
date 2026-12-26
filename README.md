@@ -18,7 +18,7 @@
 
 </div>
 
-## <img src="./bina.svg" width="24" /> about
+## <img src="./bina.png" width="24" /> about
 
 <table>
 <tr>
@@ -38,13 +38,13 @@ learn python and turn little ideas into real things.
 </table>
 
 
-## <img src="./bina.svg" width="24" /> Currently:
+## <img src="./bina.png" width="24" /> Currently:
 
 | learning | loving &lt;3 | dreaming |
 |:---:|:---:|:---:|
 | python | my [boyfriend](https://github.com/dekronite) | about C6 columbina |
 
-## <img src="./bina.svg" width="24" /> stack
+## <img src="./bina.png" width="24" /> stack
 
 <div align="center">
 
@@ -54,7 +54,7 @@ learn python and turn little ideas into real things.
 
 </div>
 
-## <img src="./bina.svg" width="24" /> stats
+## <img src="./bina.png" width="24" /> stats
 
 <div align="center">
 
@@ -74,7 +74,7 @@ learn python and turn little ideas into real things.
 
 <br>
 
-<img src="./bina.svg" width="45" alt="bina" />
+<img src="./bina.png" width="45" alt="bina" />
 
 <a href="https://discord.com/users/530782670708408322"><img src="https://img.shields.io/badge/discord-zzxxvcx-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=1a0a16" alt="discord" /></a>
 
