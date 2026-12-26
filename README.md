@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="vivi, la signora" />
+<img src="./banner.png" width="100%" alt="vivi" />
 
 ![dev](https://img.shields.io/badge/dev-c91f6d?style=for-the-badge)
 ![columbina enjoyer](https://img.shields.io/badge/columbina_enjoyer-ff8fd1?style=for-the-badge&logoColor=white)
-![cat person](https://img.shields.io/badge/cat_person-3d0a2e?style=for-the-badge)
+![meow](https://img.shields.io/badge/meow-3d0a2e?style=for-the-badge)
 
 <p>
 <a href="https://github.com/vividavincibruh?tab=followers"><img src="https://img.shields.io/github/followers/vividavincibruh?style=for-the-badge&logo=github&logoColor=white&label=followers&labelColor=1a0a16&color=c91f6d" alt="followers" /></a>
@@ -20,11 +20,29 @@
 
 ## <img src="./bina.svg" width="24" /> about
 
-i mess with python, mostly scripts and little tools
+<table>
+<tr>
+<td width="50%" valign="top">
 
-i like git, github and vscode more than i probably should
+### my philosophy
+make it cute, then make it work. then make it cuter.
 
-meow
+</td>
+<td width="50%" valign="top">
+
+### the mission
+learn python and turn little ideas into real things.
+
+</td>
+</tr>
+</table>
+
+
+## <img src="./bina.svg" width="24" /> Currently:
+
+| learning | loving &lt;3 | dreaming |
+|:---:|:---:|:---:|
+| python | my [boyfriend](https://github.com/dekronite) | about C6 columbina |
 
 ## <img src="./bina.svg" width="24" /> stack
 
@@ -57,6 +75,8 @@ meow
 <br>
 
 <img src="./bina.svg" width="45" alt="bina" />
+
+<a href="https://discord.com/users/530782670708408322"><img src="https://img.shields.io/badge/discord-zzxxvcx-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=1a0a16" alt="discord" /></a>
 
 `vividavincibruh`
 
