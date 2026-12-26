@@ -1,59 +1,63 @@
 <div align="center">
 
-<img width="220" src="./columbina.jpg" alt="Columbina profile picture"/>
+<img src="./banner.svg" width="100%" alt="vivi, la signora" />
 
-[**HOME**](#welcome) ・ [**ABOUT**](#about-me) ・ [**CURRENTLY**](#currently) ・ [**CONTACT**](#contact)
+![dev](https://img.shields.io/badge/dev-c91f6d?style=for-the-badge)
+![columbina enjoyer](https://img.shields.io/badge/columbina_enjoyer-ff8fd1?style=for-the-badge&logoColor=white)
+![cat person](https://img.shields.io/badge/cat_person-3d0a2e?style=for-the-badge)
+
+<p>
+<a href="https://github.com/vividavincibruh?tab=followers"><img src="https://img.shields.io/github/followers/vividavincibruh?style=for-the-badge&logo=github&logoColor=white&label=followers&labelColor=1a0a16&color=c91f6d" alt="followers" /></a>
+<img src="https://komarev.com/ghpvc/?username=vividavincibruh&style=for-the-badge&label=profile+views&color=ff8fd1" alt="profile views" />
+<img src="https://img.shields.io/github/stars/vividavincibruh?style=for-the-badge&logo=github&logoColor=white&label=stars&labelColor=1a0a16&color=ff8fd1" alt="stars" />
+</p>
+
+<img src="./dialogue.svg" width="90%" alt="dialogue" />
+
+<img src="./divider.svg" width="100%" alt="" />
 
 </div>
 
+## <img src="./bina.svg" width="24" /> about
 
-<div align="center">
+i mess with python, mostly scripts and little tools
 
-## Welcome
-
-
-
+i like git, github and vscode more than i probably should
 
 meow
 
+## <img src="./bina.svg" width="24" /> stack
 
-![Python](https://img.shields.io/badge/Python-8B1E5B?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-A61E63?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-C2185B?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-E0246E?style=for-the-badge&logoColor=white)
+<div align="center">
 
-## About Me
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" alt="tools" />
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img src="./divider.svg" width="100%" alt="" />
 
-### My Philosophy
-Make it cute, then make it work. Then make it cuter.
+</div>
 
-</td>
-<td width="50%" valign="top">
+## <img src="./bina.svg" width="24" /> stats
 
-### The Mission
-Learn Python and turn little ideas into real things.
+<div align="center">
 
-</td>
-</tr>
-</table>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vividavincibruh&theme=radical" alt="profile summary" />
 
-## Currently
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vividavincibruh&theme=radical" alt="stats" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vividavincibruh&theme=radical&utcOffset=0" alt="productive time" />
 
-| Learning |  Loving<3 | Dreaming |
-|:---:|:---:|:---:|
-| Python | My [boyfriend](https://github.com/dekronite) | About C6 Columbina |
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vividavincibruh&theme=radical" alt="languages by repo" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vividavincibruh&theme=radical" alt="languages by commit" />
 
-## Stats
+<img src="https://streak-stats.demolab.com?user=vividavincibruh&hide_border=true&background=1A0A16&ring=C91F6D&fire=FF8FD1&currStreakNum=FFE6F4&sideNums=FFE6F4&currStreakLabel=FF8FD1&sideLabels=E9B8D4&dates=C98BB0" alt="streak" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=111830&title_color=FF4FA3&text_color=FFE4F1&icon_color=FF8AC2" alt="GitHub stats"/>
-<img height="170" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=111830&ring=FF4FA3&fire=FF8AC2&currStreakLabel=FF4FA3&sideLabels=FFE4F1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FF8AC2" alt="Streak"/>
+<br><br>
 
-## Contact
+<sub>addio, for now</sub>
 
-Discord: zzxxvcx
+<br>
+
+<img src="./bina.svg" width="45" alt="bina" />
+
+`vividavincibruh`
 
 </div>
